@@ -34,6 +34,7 @@ import natural_overlay from "./layers/natural/overlay.js";
 import natural_line from "./layers/natural/line.js";
 import natural_tree from "./layers/natural/tree.js";
 import natural_trunk from "./layers/natural/trunk.js";
+import natural_water_label from "./layers/natural/label.js";
 import power_background from "./layers/power/background.js";
 import power_tower from "./layers/power/tower.js";
 import power_cable from "./layers/power/cable.js";
@@ -124,6 +125,7 @@ export default {
         power_tower,
         natural_tree,
         natural_trunk,
+        natural_water_label,
         leisure_line,
         boundary_line,
         waterway_label,
